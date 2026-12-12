@@ -56,7 +56,7 @@ In Claude Code:
 
 ## Publisher, sources and disclosures
 
-- **Publisher.** getregdata (getregdata.com). The plugin is free and MIT-licensed.
+- **Publisher.** getregdata (getregdata.com). The plugin is free and MIT-licensed. Privacy policy: [PRIVACY.md](PRIVACY.md).
 - **No promotion.** The skills contain no advertising, sponsored content, affiliate links or product recommendations, the publisher's own products included.
 - **No executable components.** The plugin has no hooks, scripts or MCP servers. It is a manifest, this README, a licence, an icon and 25 instruction files. The instruction files contain example curl commands and one short Python snippet, which Claude may run in your session.
 - **What is sent, and where.** Requests go from your session to the source in the table above, or to another open-data host of the same body. They carry the name or identifier being looked up. Three skills send more because the source asks for it: `sec-edgar-us` sends a User-Agent with a contact name and e-mail that Claude asks you for (an SEC rule), `gleif-lei-lookup` sends a generic User-Agent, and `vies-vat-validation` sends your own VAT number if you want a consultation number as proof of the check. `sanctions-screening` downloads the EU list with the anonymous token that the EU publishes in its own download link. Nothing is sent to getregdata.

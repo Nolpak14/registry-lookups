@@ -1,6 +1,7 @@
 {
   "name": "getregdata-registry-lookups",
-  "version": "1.1.7",
+  "displayName": "getregdata Registry Lookups",
+  "version": "1.1.8",
   "description": "Free company lookups from official public registers and other open public sources - no API key, no account. Poland (KRS extract and VAT white list), Czechia (ARES), Norway, Finland, France, Latvia, Lithuania, Romania, Brazil, Costa Rica, Dominican Republic, Hong Kong, Israel, Singapore, Thailand and US SEC EDGAR, plus EU VAT validation, global LEI resolution (GLEIF), sanctions screening (OFAC, EU, UK, UN), ICIJ Offshore Leaks red flags, EU lobbying and funding, and public-procurement awards (EU TED, US federal, World Bank).",
   "author": {
     "name": "getregdata",
@@ -21,5 +22,9 @@
     "krs",
     "ares",
     "free-api"
-  ]
+  ],
+  "documentationUrl": "https://github.com/Nolpak14/registry-lookups#readme",
+  "supportUrl": "https://github.com/Nolpak14/registry-lookups/issues",
+  "privacyPolicyUrl": "https://github.com/Nolpak14/registry-lookups/blob/master/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/Nolpak14/registry-lookups/blob/master/LICENSE"
 }
